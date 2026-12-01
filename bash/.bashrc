@@ -30,6 +30,7 @@ alias connect='doas nmcli device wifi connect'
 
 alias arab='trans -b -no-ansi :ar'
 
+export PYRENODE_PATH=/opt/renode
 export EDITOR=nvim
 #PS1='[\u@\h \W]\$ '
 #PS1='\[\e[38;5;250m\][\u@\h \W]     \[\e[0m\] '
@@ -39,5 +40,4 @@ export PICO_SDK_PATH=~/pico/pico-sdk
 export PICO_SDK_PATH=~/pico/pico-sdk
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/opt/gcc-arm-none-eabi-10.3-2021.10/bin:$PATH"
-
 [ -f ~/.scripts/gruvbox.sh ] && . ~/.scripts/gruvbox.sh

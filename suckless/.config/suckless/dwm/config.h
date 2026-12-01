@@ -113,7 +113,7 @@ static const Key keys[] = {
 	{ MODKEY|ShiftMask,             XK_q,      quit,           {0}},
 	{ SUPER, XK_c, spawn, SHCMD("~/.local/bin/pycalc") },
 	{ SUPER, XK_l, spawn, SHCMD("openlink") },
-	{ SUPER, XK_w, spawn, SHCMD("openword") },
+	{ SUPER, XK_s, spawn, SHCMD("openword") },
 	{ 0,           XF86XK_Display, spawn, SHCMD("projector mirror") },
 	{ SUPER, XK_F8,      spawn, SHCMD("projector mirror") },
 	{ SUPER, XK_F9,   spawn, SHCMD("projector extend") },
